@@ -2,10 +2,8 @@
 
 **Sistem Monitoring Energi Terbarukan dan Jejak Karbon**
 
-Proyek Akhir (Responsi 2) Praktikum Pemrograman Web 1
+Proyek Akhir Mata Kuliah Pemrograman Web 1
 Jurusan Informatika, Fakultas Teknik, Universitas Jenderal Soedirman
-
-**Tema SDGs:** SDG 7 (Affordable and Clean Energy) dan SDG 13 (Climate Action)
 
 ## 1. Deskripsi Proyek
 
@@ -30,14 +28,7 @@ Penggunaan listrik yang boros berkontribusi pada meningkatnya emisi gas rumah ka
 - Pengguna mengetahui dampak lingkungan dari pemakaian energinya.
 - Mendukung upaya pengurangan emisi pada skala rumah tangga.
 
-## 3. Keterkaitan dengan SDGs
-
-| SDG | Keterkaitan |
-| --- | --- |
-| SDG 7: Affordable and Clean Energy | Mendorong efisiensi dan penghematan energi serta menyebarkan informasi energi bersih. |
-| SDG 13: Climate Action | Menghitung jejak karbon dan mendorong tindakan nyata untuk mengurangi emisi. |
-
-## 4. Daftar Modul dan Fitur
+## 3. Daftar Modul dan Fitur
 
 | No | Modul | Deskripsi | Berkas utama |
 | --- | --- | --- | --- |
@@ -53,7 +44,7 @@ Penggunaan listrik yang boros berkontribusi pada meningkatnya emisi gas rumah ka
 
 Fitur pendukung: validasi form di sisi klien (JavaScript) dan sisi server (PHP), token CSRF pada setiap form, prepared statement untuk seluruh query, serta pembatasan data per pengguna.
 
-## 5. Teknologi yang Digunakan
+## 4. Teknologi yang Digunakan
 
 - HTML dan CSS untuk struktur dan tampilan halaman
 - JavaScript untuk validasi form, pratinjau perhitungan, dan grafik (Canvas) di sisi klien
@@ -61,7 +52,7 @@ Fitur pendukung: validasi form di sisi klien (JavaScript) dan sisi server (PHP),
 - XAMPP (Apache, MySQL, PHP) sebagai server lokal
 - Visual Studio Code sebagai editor, Git dan GitHub untuk version control
 
-## 6. Panduan Instalasi dan Konfigurasi
+## 5. Panduan Instalasi dan Konfigurasi
 
 ### Prasyarat
 
@@ -75,7 +66,7 @@ Fitur pendukung: validasi form di sisi klien (JavaScript) dan sisi server (PHP),
 1. Clone atau unduh repository ini:
 
    ```bash
-   git clone https://github.com/<username>/greentrack.git
+   git clone https://github.com/afifmuflikhuddin/GreenTrack2.git greentrack
    ```
 
 2. Pindahkan folder proyek ke direktori `htdocs` XAMPP (contoh: `C:\xampp\htdocs\greentrack`).
@@ -88,14 +79,14 @@ Fitur pendukung: validasi form di sisi klien (JavaScript) dan sisi server (PHP),
    $koneksi = mysqli_connect("localhost", "root", "", "greentrack") or die("Gagal koneksi");
    ```
 
-## 7. Panduan Menjalankan Aplikasi
+## 6. Panduan Menjalankan Aplikasi
 
 1. Pastikan Apache dan MySQL sudah berjalan di XAMPP.
 2. Buka browser dan akses `http://localhost/greentrack`.
 3. Daftar akun baru melalui halaman Registrasi, lalu Login.
 4. Mulai menambahkan data pemakaian energi dan jelajahi fitur lainnya dari dashboard.
 
-## 8. Struktur Folder
+## 7. Struktur Folder
 
 ```
 greentrack/
@@ -127,16 +118,14 @@ greentrack/
 └── profil.php
 ```
 
-## 9. Anggota Tim
+## 8. Pengembang
 
 | Nama | NIM | Peran | Tanggung Jawab |
 | --- | --- | --- | --- |
-| Afif Muflikhuddin | H1D025061 | Pengembang web, database, hosting, dan repository | Membuat website dan database, memasang di hosting, serta membuat dan mengelola repository GitHub (upload kode, commit) |
-| Raditya Ghani | H1D025151 | Dokumentasi dan pengujian | Melengkapi isi README.md (anggota tim, tangkapan layar), menguji semua fitur dan mencatat bug, menyusun naskah dan skenario video |
-| Muhammad Akbar Nur Fauzi | H1D025166 | Desain dan publikasi | Membuat Project Showcase (slide), mengambil screenshot, mengedit dan mengunggah video ke YouTube, mengumpulkan tautan untuk dikumpulkan |
+| Afif Muflikhuddin | H1D025061 | Pengembang | Merancang dan membuat website serta database, menguji seluruh fitur, menyusun dokumentasi, serta membuat dan mengelola repository GitHub |
 
-## 10. Catatan
+## 9. Catatan
 
 Nilai awal tarif listrik (Rp 1.444,70/kWh) dan faktor emisi (0,87 kg CO₂/kWh) hanya perkiraan. Keduanya dapat diatur melalui menu Pengaturan. Gunakan nilai dari sumber resmi agar hasil perhitungan akurat.
 
-*Dikembangkan untuk Responsi 2 Praktikum Pemrograman Web 1, Informatika Unsoed, 2026.*
+*Dikembangkan oleh Afif Muflikhuddin untuk Projek AKhir Mata Kuliah Pemrograman Web 1, Informatika Unsoed, 2026.*
